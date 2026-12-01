@@ -1,0 +1,6 @@
+# mpv / TorrServer runtime files that must never be committed
+torrserver_state.json
+watch_later/
+script-opts/torrserver.conf.local
+*.log
+*.bak
